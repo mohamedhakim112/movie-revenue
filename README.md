@@ -1,6 +1,12 @@
 # Shubbak · Movie revenue prediction
 
-Open the downloaded [index.html](index.html) in a browser. Pick a genre, set a production budget and try **Compare all 7 models**. The page includes the model data and runs the prediction locally.
+**[Open the live demo](https://mohamedhakim112.github.io/movie-revenue/)** · [Download the offline version](https://raw.githubusercontent.com/mohamedhakim112/movie-revenue/main/index.html)
+
+Change the budget, release date or genre, then select **Compare all 7 models** to see how the estimates differ.
+
+[![Shubbak movie revenue form and sample XGBoost estimate](preview.png)](https://mohamedhakim112.github.io/movie-revenue/)
+
+For offline use, save the linked HTML file and open it in a browser. The data used by the demo is embedded in the file.
 
 ## Recorded test results
 
